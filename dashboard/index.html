@@ -239,6 +239,7 @@
         <span>웹 <b id="cntWeb">—</b></span>
         <span>인스타그램 <b id="cntInsta">—</b></span>
         <span>개별통보 <b id="cntDirect">—</b></span>
+        <span>발표일 확정 <b id="cntDated">—</b></span>
       </div>
     </div>
 
@@ -260,6 +261,7 @@
         <span>추첨 <b id="lottoDraw">—</b></span>
         <span>구매 <b id="lottoBuy">—</b></span>
         <span>예치금 <b id="lottoBalance">—</b></span>
+        <span>지급기한 <b id="lottoClaims">—</b></span>
       </div>
       <p class="cap" id="lottoNote"></p>
     </div>
@@ -374,6 +376,7 @@
     $("cntWeb").textContent = num(g.filter(function (x) { return x.channel === "웹"; }).length);
     $("cntInsta").textContent = num(g.filter(function (x) { return x.channel === "인스타그램"; }).length);
     $("cntDirect").textContent = num(g.filter(function (x) { return x.status === "개별통보"; }).length);
+    $("cntDated").textContent = num(g.filter(function (x) { return !!x.announce; }).length);
 
     var upcoming = g
       .filter(function (x) { return x.announce && daysFromToday(x.announce) >= 0; })
@@ -398,6 +401,7 @@
       $("lottoDraw").textContent = lot.drawLabel || lot.drawDate;
       $("lottoBuy").textContent = lot.purchaseAt;
       $("lottoBalance").textContent = num(lot.balance) + "원";
+      $("lottoClaims").textContent = lot.claims || "—";
       $("lottoNote").textContent = lot.note || "";
     }
 
