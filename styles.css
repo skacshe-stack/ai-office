@@ -189,6 +189,8 @@ html[data-theme="dark"] .logo { color: #06201c; background: linear-gradient(150d
   transition: background .15s, border-color .15s, color .15s, transform .1s;
 }
 .icon-btn:hover { background: var(--panel-2); color: var(--text); border-color: var(--line-strong); }
+a.icon-btn { text-decoration: none; }
+a.icon-btn:hover { text-decoration: none; }
 .icon-btn:active { transform: scale(.96); }
 .icon-btn svg {
   width: 18px; height: 18px;
