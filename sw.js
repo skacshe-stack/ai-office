@@ -35,6 +35,8 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   // 외부 API(Firestore·Worker·AI)는 캐시하지 않습니다.
   if (url.origin !== self.location.origin) return;
+  // 현황판(dashboard)은 항상 최신 숫자를 보여야 하므로 서비스 워커 캐시를 거치지 않습니다.
+  if (url.pathname.indexOf("/dashboard/") !== -1) return;
 
   if (req.mode === "navigate") {
     event.respondWith(

@@ -162,8 +162,17 @@ ai-office/
 ├─ manifest.json         PWA 매니페스트
 ├─ sw.js                 서비스 워커 (앱 셸 캐시)
 ├─ assets/icons/         PWA · 파비콘 아이콘
+├─ dashboard/            경품·로또·앱테크 현황판 (index.html + data.json)
 └─ screenshots/          README 미리보기 캡처
 ```
+
+---
+
+### 현황판 (dashboard/)
+
+상단 바의 막대그래프 아이콘 또는 `https://skacshe-stack.github.io/ai-office/dashboard/` 로 열립니다.
+무료 경품 응모 45건의 발표 일정, 이번 주 로또 구매 내역, 매일 출석·적립 잔액을 보여줍니다.
+숫자는 전부 `dashboard/data.json` 한 파일에서 오므로, 값을 바꾸려면 그 파일만 고쳐 `main`과 `gh-pages`에 푸시하면 됩니다.
 
 ---
 
