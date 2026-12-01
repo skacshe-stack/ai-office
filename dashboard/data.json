@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-01T14:52:00+09:00",
- "updatedLabel": "2026-12-01 14:52 KST",
+ "updatedAt": "2026-12-01T15:15:00+09:00",
+ "updatedLabel": "2026-12-01 15:15 KST",
  "owner": "도유니",
  "sources": [
-  "scheduled-actions/🎁-무료-경품-당첨-발표-확인/notes.md (응모 54건 · 2026-12-01 14:52 기준)",
+  "scheduled-actions/🎁-무료-경품-당첨-발표-확인/notes.md (응모 61건 · 2026-12-01 15:15 기준)",
   "동행복권 구매 완료 화면 (2026-11-30 09:36:31, 제1253회 자동 1게임)",
   "오늘 출석·적립 실행 결과 (2026-12-01 09:22)"
  ],
@@ -667,6 +667,97 @@
    "announceLabel": "공지 확인",
    "how": "공지 확인·개별 연락",
    "note": "11/30 접수 · 참여 ~12/6 23:30 · 네이버폼 19문항"
+  },
+  {
+   "id": "g55",
+   "status": "대기",
+   "channel": "인스타그램",
+   "organizer": "한국수산회 (@korea_seafood_info)",
+   "title": "2026 수산대전 장바구니 결산 이벤트",
+   "prize": "맘스터치 간장마늘 싸이순살 (30명)",
+   "announce": "2026-12-07",
+   "announceLabel": "2026-12-07",
+   "how": "게시물 · 계정 피드 · DM",
+   "note": "12/1 응모 · 기억에 남는 행사·수산물 댓글 · 참여 ~12/6",
+   "url": "https://www.instagram.com/p/DgXFHhZkpa1/"
+  },
+  {
+   "id": "g56",
+   "status": "대기",
+   "channel": "인스타그램",
+   "organizer": "이아이씨엔 (@eicn_official)",
+   "title": "팔로우 이벤트 (상담센터 개선 아이디어)",
+   "prize": "네이버페이 포인트 5,000원 (10명)",
+   "announce": "2026-12-10",
+   "announceLabel": "2026-12-10",
+   "how": "게시물 · 개별 DM",
+   "note": "12/1 응모 · 전화 상담 시 바라는 점 댓글 · 참여 11/30~12/7",
+   "url": "https://www.instagram.com/p/DgWkbsOxzoh/"
+  },
+  {
+   "id": "g57",
+   "status": "대기",
+   "channel": "인스타그램",
+   "organizer": "하츠 (@haatz_korea · @haatz_official)",
+   "title": "초성 퀴즈 이벤트 (욕실 온풍기)",
+   "prize": "올리브영 모바일 상품권 5,000원 (5명)",
+   "announce": "2026-12-03",
+   "announceLabel": "2026-12-03",
+   "how": "게시물 · 개인 DM",
+   "note": "12/1 응모 · 정답 티오람 미니플러스 · 참여 11/27~12/1",
+   "url": "https://www.instagram.com/p/DgPM2ffgLbb/"
+  },
+  {
+   "id": "g58",
+   "status": "대기",
+   "channel": "인스타그램",
+   "organizer": "더 시에나 프리모 (@thesiena_primo)",
+   "title": "팔로우 이벤트 (제주여행)",
+   "prize": "스타벅스 아메리카노 (20명)",
+   "announce": "2026-12-15",
+   "announceLabel": "2026-12-15",
+   "how": "게시물 · 개별 DM",
+   "note": "12/1 응모 · 함께 가고 싶은 사람 댓글 · 참여 11/30~12/13",
+   "url": "https://www.instagram.com/p/DgWk-s4IHOb/"
+  },
+  {
+   "id": "g59",
+   "status": "대기",
+   "channel": "인스타그램",
+   "organizer": "한국예탁결제원 (@ksd._.official)",
+   "title": "인스타그램 팔로우 이벤트",
+   "prize": "배달의민족 3만원권 (5명) + 컴포즈 아메리카노 (20명)",
+   "announce": "2026-12-14",
+   "announceLabel": "2026-12-14",
+   "how": "게시물 고정 댓글 · 계정 공지",
+   "note": "12/1 응모 · 팔로우 완료 댓글 · 참여 11/30~12/9",
+   "url": "https://www.instagram.com/p/DgW7QGzlnwe/"
+  },
+  {
+   "id": "g60",
+   "status": "대기",
+   "channel": "인스타그램",
+   "organizer": "재정경제부 (@mofekorea)",
+   "title": "수출규모 퀴즈 이벤트",
+   "prize": "커피 쿠폰 (30명)",
+   "announce": null,
+   "announceLabel": "12/11 (정리 사이트 기준)",
+   "how": "게시물 · 블로그 공지",
+   "note": "12/1 응모 · 정답 1조 달러 · 참여 11/30~12/6",
+   "url": "https://www.instagram.com/p/DgWmhqxPrIk/"
+  },
+  {
+   "id": "g61",
+   "status": "대기",
+   "channel": "인스타그램",
+   "organizer": "대한적십자사 혈액관리본부 (@redstoryteller)",
+   "title": "2027 헌혈공모전 갤러리 달력 이벤트",
+   "prize": "2027년 헌혈공모전 수상작 갤러리 달력 (50명)",
+   "announce": "2026-12-08",
+   "announceLabel": "2026-12-08",
+   "how": "게시물 · 계정 공지",
+   "note": "12/1 응모 · 새해 헌혈 다짐 댓글 · 참여 11/27~12/6",
+   "url": "https://www.instagram.com/p/DgOZriLP4sH/"
   }
  ],
  "lottery": {
